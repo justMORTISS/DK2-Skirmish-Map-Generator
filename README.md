@@ -22,7 +22,7 @@ A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and
 - The last planned wave brings the **Lord of the Land**, then come **endless waves**
 - **Fair for everyone:** every keeper gets exactly the same base area, resources, forts and distances
 - **Presets** (Clean / Citadel / Siege) for a quick game, **advanced options** if you like to tinker
-- Every map has a short summary: when each wave comes and what's in it
+- Every map has a visual summary: key numbers with game icons, a **wave timeline** and the hero parties, and it updates live as you change options
 
 ## Requirements
 
@@ -46,7 +46,7 @@ The app doesn't change any game or mod files. It only adds new map files to the 
 ## How to use
 
 1. Pick a **map type**, your **opponents** (AAO or original AI), the number of keepers and the map size.
-2. Click **Generate map**. You'll see a preview and a summary.
+2. Click **Generate map**. You'll see a preview and a summary with a wave timeline. Change any option and the map updates live (same seed). Click **Generate map** again for a brand new one.
 3. Like it? Click **Save to game**. The map appears in the game's skirmish map list under the name you gave it (or an automatic one).
 4. **My generated maps…** lists everything you saved and lets you delete maps you don't need anymore.
 
