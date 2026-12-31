@@ -13,7 +13,7 @@ Endless new skirmish maps for <b>Dungeon Keeper 2</b> – with heroes to fight o
 
 ## What is it?
 
-A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and saves them straight into your game. It is made to pair with the **Advanced AI Overhaul (AAO)** mod: you play against tougher AI keepers, and on top of that every keeper also has to fight the heroes. It works like a PvE mode with a bit of a roguelike feel: each map is different, and the waves never stop.
+A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and saves them straight into your game. It is made to pair with the **[Advanced AI Overhaul (AAO)](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** mod by GeroyAnekdotov: you play against tougher AI keepers, and on top of that every keeper also has to fight the heroes. It works like a PvE mode with a bit of a roguelike feel: each map is different, and the waves never stop.
 
 - **2–5 keepers** (pink included), map sizes 80×80 to 128×128
 - **Terrain types:** mixed, open caves, lakes and islands, lava lakes, rock corridors
@@ -27,7 +27,7 @@ A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and
 ## Requirements
 
 - Dungeon Keeper 2 (Steam or GOG), on Windows 10/11
-- Recommended: the **Flame** mod loader with the **AAO** AI mod. That's the setup the generator is tested and balanced on (AAO on Normal).
+- Recommended: the **Flame** mod loader with the **[AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** AI mod. That's the setup the generator is tested and balanced on (AAO on Normal).
 - Without AAO, pick **Opponents → Original game AI** in the app. It switches to a much easier set, otherwise the heroes are too strong for the vanilla bots. *This set isn't fully tested in game yet, so feedback is welcome.*
 
 The app doesn't change any game or mod files. It only adds new map files to the game's maps folder. It uses the graphics from your own DK2 install for its look, and no game files are included.
@@ -63,7 +63,7 @@ Free to download and play. **All rights reserved**: please don't redistribute, s
 
 ## 🇵🇱 Polski
 
-**Co to jest?** Aplikacja na Windows, która generuje losowe mapy do trybu potyczki w Dungeon Keeper 2 i zapisuje je od razu w grze. Powstała do grania z modem **AAO**: walczysz z mocniejszymi strażnikami AI, a do tego wszyscy muszą odpierać bohaterów. Działa to jak tryb PvE z nutą roguelike: każda mapa jest inna, a fale nigdy się nie kończą.
+**Co to jest?** Aplikacja na Windows, która generuje losowe mapy do trybu potyczki w Dungeon Keeper 2 i zapisuje je od razu w grze. Powstała do grania z modem **[AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** (GeroyAnekdotov): walczysz z mocniejszymi strażnikami AI, a do tego wszyscy muszą odpierać bohaterów. Działa to jak tryb PvE z nutą roguelike: każda mapa jest inna, a fale nigdy się nie kończą.
 
 **Co ma:**
 - 2–5 strażników (z różowym);
@@ -76,7 +76,7 @@ Free to download and play. **All rights reserved**: please don't redistribute, s
 
 **Wymagania:**
 - Dungeon Keeper 2 na Windows 10/11.
-- Zalecane: Flame z modem AAO, bo na tym zestawie wszystko jest sprawdzone (AAO Normal).
+- Zalecane: Flame z modem [AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul), bo na tym zestawie wszystko jest sprawdzone (AAO Normal).
 - Bez AAO wybierz w aplikacji **Przeciwnicy → Oryginalne AI gry**. To łatwiejszy zestaw, jeszcze w testach.
 - Aplikacja nie zmienia plików gry ani modów, tylko dodaje mapy. Grafiki bierze z Twojej instalacji gry.
 
