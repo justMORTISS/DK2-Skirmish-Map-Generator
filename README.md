@@ -53,7 +53,12 @@ The same **seed** always gives the same map, so you can share a seed with friend
 
 ## Feedback
 
-Found a bug, or are the waves too strong or too weak? Open an **[Issue](../../issues)** and add the map summary from the app (or the seed and settings).
+Found a bug, or are the waves too strong or too weak? Post on Discord or open an **[Issue](../../issues)**, and please add the map details:
+
+1. Click **Copy for bug report** next to the map summary. For a map you saved earlier, use **My generated maps…**, select it and click the same button.
+2. Paste it (Ctrl+V) into your message.
+
+This copies the app version, seed, all settings and the summary, so the exact same map can be recreated and checked.
 
 ## License
 
@@ -84,5 +89,7 @@ Free to download and play. **All rights reserved**: please don't redistribute, s
 1. Pobierz `GeneratorMapDK2.zip` z **[Releases](../../releases)**.
 2. Rozpakuj go do nowego folderu w folderze gry, np. `Dungeon Keeper 2\MapGenerator\`. `GeneratorMapDK2.exe` i folder `_internal` muszą leżeć razem.
 3. Uruchom `GeneratorMapDK2.exe`. Jeśli pojawi się niebieskie okno „System Windows ochronił ten komputer”, kliknij **Więcej informacji → Uruchom mimo to**. Aplikacja nie ma płatnego podpisu, ale nie potrzebuje praw administratora i nie łączy się z internetem.
+
+**Zgłaszanie błędów:** kliknij **Kopiuj do zgłoszenia błędu** obok podsumowania mapy (dla zapisanej wcześniej mapy: **Moje wygenerowane mapy…** → zaznacz → ten sam przycisk) i wklej wynik w wiadomości na Discordzie albo w zgłoszeniu na GitHubie.
 
 **Licencja:** pobieranie i granie za darmo. Wszelkie prawa zastrzeżone: nie rozpowszechniaj, nie sprzedawaj i nie przerabiaj aplikacji.
