@@ -35,10 +35,11 @@ The app doesn't change any game or mod files. It only adds new map files to the 
 ## Install
 
 1. Download the latest `GeneratorMapDK2.zip` from **[Releases](../../releases)**.
-2. Unpack it into a new folder inside your game folder, for example:
+2. Unpack it into a new folder inside **the game folder you play from**, for example:
    `...\Steam\steamapps\common\Dungeon Keeper 2\MapGenerator\`
+   **Using Flame Mod Manager?** It keeps a separate copy of the game. Use the folder it shows as *Game folder*, e.g. `...\Dungeon Keeper 2 - Flame ModLoader\MapGenerator\`. The generator is a separate app, not a Flame mod, so **don't** add it with *Install Mod…*.
    You should then have `GeneratorMapDK2.exe` and the `_internal` folder next to each other. Keep them together, because the exe doesn't run without `_internal`.
-3. Run `GeneratorMapDK2.exe`.
+3. Run `GeneratorMapDK2.exe`. Check the **Game:** line at the top: maps are saved into that copy of the game. If it's not the one you play from, click **Change game folder…**.
 
 **"Windows protected your PC"?** That blue SmartScreen window shows up because the app isn't signed with a paid certificate. Click **More info → Run anyway**. The app doesn't need admin rights, doesn't connect to the internet and doesn't install anything.
 
@@ -87,7 +88,7 @@ Free to download and play. **All rights reserved**: please don't redistribute, s
 
 **Instalacja:**
 1. Pobierz `GeneratorMapDK2.zip` z **[Releases](../../releases)**.
-2. Rozpakuj go do nowego folderu w folderze gry, np. `Dungeon Keeper 2\MapGenerator\`. `GeneratorMapDK2.exe` i folder `_internal` muszą leżeć razem.
+2. Rozpakuj go do nowego folderu w folderze gry, z którego grasz, np. `Dungeon Keeper 2\MapGenerator\`. Jeśli używasz **Flame Mod Managera**, to jest jego osobna kopia gry, np. `Dungeon Keeper 2 - Flame ModLoader\MapGenerator\`. Generator to osobny program, nie mod Flame, więc nie dodawaj go przez *Install Mod…*. `GeneratorMapDK2.exe` i folder `_internal` muszą leżeć razem.
 3. Uruchom `GeneratorMapDK2.exe`. Jeśli pojawi się niebieskie okno „System Windows ochronił ten komputer”, kliknij **Więcej informacji → Uruchom mimo to**. Aplikacja nie ma płatnego podpisu, ale nie potrzebuje praw administratora i nie łączy się z internetem.
 
 **Zgłaszanie błędów:** kliknij **Kopiuj do zgłoszenia błędu** obok podsumowania mapy (dla zapisanej wcześniej mapy: **Moje wygenerowane mapy…** → zaznacz → ten sam przycisk) i wklej wynik w wiadomości na Discordzie albo w zgłoszeniu na GitHubie.
