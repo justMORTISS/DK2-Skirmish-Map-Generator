@@ -27,7 +27,7 @@ A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and
 ## Requirements
 
 - Dungeon Keeper 2 (Steam or GOG), on Windows 10/11
-- Recommended: the **Flame** mod loader with the **[AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** AI mod. That's the setup the generator is tested and balanced on (AAO on Normal).
+- Recommended: the **Flame** mod loader with the **[AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** AI mod. That's the setup the generator is tested and balanced on (AAO on Normal and Hard).
 - Without AAO, pick **Opponents → Original game AI** in the app. It switches to a much easier set, otherwise the heroes are too strong for the vanilla bots. *This set isn't fully tested in game yet, so feedback is welcome.*
 
 The app doesn't change any game or mod files. It only adds new map files to the game's maps folder. It uses the graphics from your own DK2 install for its look, and no game files are included.
@@ -82,7 +82,7 @@ Free to download and play. **All rights reserved**: please don't redistribute, s
 
 **Wymagania:**
 - Dungeon Keeper 2 na Windows 10/11.
-- Zalecane: Flame z modem [AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul), bo na tym zestawie wszystko jest sprawdzone (AAO Normal).
+- Zalecane: Flame z modem [AAO](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul), bo na tym zestawie wszystko jest sprawdzone (AAO Normal i Hard).
 - Bez AAO wybierz w aplikacji **Przeciwnicy → Oryginalne AI gry**. To łatwiejszy zestaw, jeszcze w testach.
 - Aplikacja nie zmienia plików gry ani modów, tylko dodaje mapy. Grafiki bierze z Twojej instalacji gry.
 
