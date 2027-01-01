@@ -16,7 +16,7 @@ Endless new skirmish maps for <b>Dungeon Keeper 2</b> – with heroes to fight o
 A small Windows app that generates random skirmish maps for Dungeon Keeper 2 and saves them straight into your game. It is made to pair with the **[Advanced AI Overhaul (AAO)](https://github.com/GeroyAnekdotov/DK2-Advanced-AI-Overhaul)** mod by GeroyAnekdotov: you play against tougher AI keepers, and on top of that every keeper also has to fight the heroes. It works like a PvE mode with a bit of a roguelike feel: each map is different, and the waves never stop.
 
 - **2–5 keepers** (pink included), map sizes 80×80 to 128×128
-- **Terrain types:** mixed, open caves, lakes and islands, lava lakes, rock corridors
+- **Terrain types:** mixed, open caves, lakes and islands, lava lakes, rock corridors. Lakes and lava maps get winding rivers with fords, and the map edge is natural and uneven
 - **Hero outposts and forts** around the map, plus a **central citadel** with guard rooms, traps and a prize (gold, mana, gems or a prisoner to capture)
 - **Hero gates** that send waves at the keepers: from the centre (the target order changes every time you start the map) or one gate per keeper, destructible or not
 - The last planned wave brings the **Lord of the Land**, then come **endless waves**
